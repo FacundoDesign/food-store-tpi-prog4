@@ -1,0 +1,6 @@
+export { CarritoPage } from './pages/CarritoPage'
+export { CheckoutPage } from './pages/CheckoutPage'
+export { MisPedidosPage } from './pages/MisPedidosPage'
+export { PedidoPage } from './pages/PedidoPage'
+export { AdminPedidosPage } from './pages/AdminPedidosPage'
+export { AdminResumenPage } from './pages/AdminResumenPage'
